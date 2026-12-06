@@ -1,0 +1,16 @@
+{
+  "31337": {
+    "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "name": "Open Source Crowdfund #1",
+    "goalEth": "5",
+    "durationSeconds": 604800,
+    "deployedAt": "2026-12-06T10:17:33.090Z"
+  },
+  "11155111": {
+    "address": "",
+    "name": "",
+    "goalEth": "",
+    "durationSeconds": 0,
+    "deployedAt": ""
+  }
+}

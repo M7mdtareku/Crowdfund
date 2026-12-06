@@ -1,0 +1,33 @@
+{
+  "name": "crowdfund-dapp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "compile": "bun run scripts/compile.ts",
+    "node": "bun run scripts/local-node.ts",
+    "deploy": "bun run scripts/deploy.ts",
+    "dev": "bun --bun next dev",
+    "build": "bun --bun next build",
+    "start": "bun --bun next start",
+    "test:contract": "bun test"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "viem": "^2.30.0",
+    "wagmi": "^2.15.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "ganache": "^7.9.2",
+    "solc": "^0.8.33",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0"
+  }
+}
